@@ -1,0 +1,7 @@
+#Streamlit运行方式
+ cd BERT-emotion
+ streamlit run app.py
+
+#flask运行方式
+cd BERT-emotion
+ python app.py
